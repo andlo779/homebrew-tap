@@ -1,28 +1,28 @@
 class Inputoutput < Formula
   desc "Terminal chat client for OpenAI-compatible AI models"
   homepage "https://github.com/andlo779/inputoutput"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/andlo779/inputoutput/releases/download/v0.4.0/inputoutput-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2282051901da625e311053f0f51bf93e0a42b0b42f5726fe317a929b62b40c1d"
+      url "https://github.com/andlo779/inputoutput/releases/download/v0.5.0/inputoutput-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5618d908c54a6fa2a49cb4976d2d3b66e8bf517987f61dd6de773300e8e13ace"
     end
     on_intel do
-      url "https://github.com/andlo779/inputoutput/releases/download/v0.4.0/inputoutput-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "47e8de52b311dc1017ec96f46bd4912b4fba6c77596f7bf98779ddf24693e0f1"
+      url "https://github.com/andlo779/inputoutput/releases/download/v0.5.0/inputoutput-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b9e26e261019689f99587b2ed0bf5c89e3c16ecba233b6d5fcd46f0863a3a37b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andlo779/inputoutput/releases/download/v0.4.0/inputoutput-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "91cae6adff33e3d4cb410fb075cceb411d41ea48313b87ad1f92af957dc7dd64"
+      url "https://github.com/andlo779/inputoutput/releases/download/v0.5.0/inputoutput-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a2f2372b91d55ec92f029afb4f7d7425a534fb69c6d71229e663d6fab5456095"
     end
     on_intel do
-      url "https://github.com/andlo779/inputoutput/releases/download/v0.4.0/inputoutput-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a4e6717727b585e0879616bf40ad42e87524fa769fdb31249302a194170a1c4d"
+      url "https://github.com/andlo779/inputoutput/releases/download/v0.5.0/inputoutput-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f67a5c9b6e549fc5009859c3f7bada04f7a49b0415f0a7de9efeb7400e16094f"
     end
   end
 
